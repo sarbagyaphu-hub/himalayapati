@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b32">
+  <meta name="description" content="HimalayaPati — Nepal and the world, in focus. Sports, economy, politics and international news.">
+  <title>HimalayaPati | Nepal and the World</title>
+  <link rel="icon" href="https://placehold.co/64x64/101b32/ffffff?text=HP">
+  <link rel="stylesheet" href="./styles.css?v=2">
+</head>
+<body>
+  <div class="topline"><div class="container topline-inner"><span id="todayLine">HimalayaPati — Nepal and the world</span><span>Independent journalism • Informed perspectives</span></div></div>
+  <header class="site-header">
+    <div class="container masthead">
+      <a class="brand" href="/" aria-label="HimalayaPati home">
+        <img src="https://placehold.co/220x72/101b32/ffffff?text=HIMALAYAPATI" alt="HimalayaPati logo" id="siteLogo">
+      </a>
+      <div class="header-ad ad-slot ad-header" data-ad-slot="header">
+        <span class="ad-label">ADVERTISEMENT</span><span class="ad-placeholder">Header advertisement space</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links" id="navLinks">
+          <a class="active" href="/">Home</a>
+          <a href="/?category=sports">Sports</a>
+          <a href="/?category=economy">Economy</a>
+          <a href="/?category=politics">Politics</a>
+          <a href="/?category=international">International</a>
+          <a href="/?category=technology">Technology</a>
+          <a href="/?category=entertainment">Entertainment</a>
+        </div>
+        <form class="search-form" id="searchForm"><input id="searchInput" type="search" placeholder="Search news..." aria-label="Search news"><button aria-label="Search">⌕</button></form>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-main" id="homeView">
+    <div class="breaking-strip"><strong>BREAKING</strong><div id="breakingText">The latest headlines from Nepal and around the world</div><span class="live-dot"></span></div>
+
+    <section class="section-block sports-feature">
+      <div class="section-heading sports-heading"><div><span class="eyebrow">OUR MAIN ATTRACTION</span><h1>Sports <span>Spotlight</span></h1></div><a href="/?category=sports" class="view-all">All sports news →</a></div>
+      <div class="hero-grid" id="sportsHero"><div class="loading-card">Loading sports coverage…</div></div>
+      <div class="ad-slot ad-leaderboard" data-ad-slot="sports-top"><span class="ad-label">ADVERTISEMENT</span><span class="ad-placeholder">Sports section advertisement • Leaderboard</span></div>
+      <div class="story-grid" id="sportsGrid"></div>
+    </section>
+
+    <section class="ad-slot ad-inline" data-ad-slot="homepage-mid"><span class="ad-label">ADVERTISEMENT</span><span class="ad-placeholder">Homepage advertisement space</span></section>
+
+    <section class="section-block">
+      <div class="section-heading"><div><span class="eyebrow">MARKETS • BUSINESS • DEVELOPMENT</span><h2>Economy</h2></div><a href="/?category=economy" class="view-all">More economy →</a></div>
+      <div class="story-grid" id="economyGrid"></div>
+    </section>
+    <section class="section-block">
+      <div class="section-heading"><div><span class="eyebrow">GOVERNMENT • POLICY • PUBLIC AFFAIRS</span><h2>Politics</h2></div><a href="/?category=politics" class="view-all">More politics →</a></div>
+      <div class="story-grid" id="politicsGrid"></div>
+    </section>
+    <section class="section-block">
+      <div class="section-heading"><div><span class="eyebrow">BEYOND BORDERS</span><h2>International</h2></div><a href="/?category=international" class="view-all">More international →</a></div>
+      <div class="story-grid" id="internationalGrid"></div>
+    </section>
+
+    <div class="content-ad-layout">
+      <section class="section-block latest-section"><div class="section-heading"><div><span class="eyebrow">FRESHLY REPORTED</span><h2>Latest News</h2></div></div><div id="latestList" class="latest-list"></div></section>
+      <aside class="sidebar">
+        <div class="ad-slot ad-sidebar" data-ad-slot="sidebar-1"><span class="ad-label">ADVERTISEMENT</span><span class="ad-placeholder">Sidebar ad 300 × 250</span></div>
+        <div class="sidebar-panel"><h3>Stay informed</h3><p>Follow the stories shaping Nepal and the world.</p><a href="#latestList">Explore latest stories →</a></div>
+        <div class="ad-slot ad-sidebar tall" data-ad-slot="sidebar-2"><span class="ad-label">ADVERTISEMENT</span><span class="ad-placeholder">Sidebar ad 300 × 600</span></div>
+      </aside>
+    </div>
+  </main>
+
+  <main class="container article-view hidden" id="articleView"></main>
+  <main class="container category-view hidden" id="categoryView"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><img src="https://placehold.co/220x72/ffffff/101b32?text=HIMALAYAPATI" alt="HimalayaPati" class="footer-logo"><p>Independent journalism. Local insight. Global perspective.</p></div>
+      <div><h4>Sections</h4><a href="/?category=sports">Sports</a><a href="/?category=economy">Economy</a><a href="/?category=politics">Politics</a><a href="/?category=international">International</a></div>
+      <div><h4>Contact</h4><a href="mailto:news@himalayapati.com">news@himalayapati.com</a><a href="/admin.html">Newsroom login</a></div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> HimalayaPati.com. All rights reserved.</div>
+  </footer>
+  <script src="./app.js?v=2"></script>
+</body>
+</html>
